@@ -118,11 +118,3 @@ Smart-Nutritional-App-Crew/
 ## Contributing
 
 Contributions are welcome! If you have suggestions for improvements or new features, please create a pull request or open an issue.
-
-## License
-
-This project is licensed under the MIT License. See the LICENSE file for details.
-
-## Contact
-
-For any questions or support, please contact [Hailey Thao Quach](mailto:hailey@haileyq.com).
